@@ -1,0 +1,65 @@
+# Visual Studio 构建产物
+x64/
+Debug/
+Release/
+Win32/
+
+# 编译中间文件
+*.obj
+*.o
+*.pdb
+*.ilk
+*.iobj
+*.ipdb
+*.idb
+*.tlog
+*.log
+*.recipe
+*.res
+*.pch
+*.ipch
+*.sbr
+
+# VS IDE 文件
+.vs/
+*.suo
+*.user
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+*.aps
+*.ncb
+*.cachefile
+
+# 可执行文件和动态库（排除 3rdparty 中的预编译库）
+*.exe
+*.dll
+!3rdparty/GLFW/lib/glfw3.dll
+!3rdparty/GLEW/bin/glew32.dll
+!3rdparty/freeglut/freeglut.dll
+!3rdparty/GLEW/bin/glewinfo.exe
+!3rdparty/GLEW/bin/visualinfo.exe
+
+# 静态库（排除 3rdparty 中的预编译库）
+*.lib
+!3rdparty/GLFW/lib/glfw3.lib
+!3rdparty/GLFW/lib/glfw3_mt.lib
+!3rdparty/GLFW/lib/glfw3dll.lib
+!3rdparty/GLEW/lib/glew32.lib
+!3rdparty/GLEW/lib/glew32s.lib
+!3rdparty/freeglut/freeglut.lib
+
+# GLM 测试和构建文件
+3rdparty/glm/test/
+3rdparty/glm/util/
+3rdparty/glm/.appveyor.yml
+3rdparty/glm/.travis.yml
+
+# 其他
+*.rar
+*.zip
+*.7z
+Thumbs.db
+Desktop.ini
+.DS_Store
