@@ -207,7 +207,7 @@ void updateDifficultyOverlayTexture() {
         SelectObject(memDC, oldFont); DeleteObject(font);
     };
 
-    drawCenteredLine(L"left/right click to choose the easy/hard mode", 32, 95, RGB(245, 245, 245));
+    drawCenteredLine(L"left/right arrorw key to choose the easy/hard mode", 32, 95, RGB(245, 245, 245));
     drawCenteredLine(g_difficultyMode == 1 ? L"Current: HARD" : L"Current: EASY", 42, 165,
                      g_difficultyMode == 1 ? RGB(240, 90, 90) : RGB(120, 220, 140));
     drawCenteredLine(L"left click a cell to start", 28, 240, RGB(220, 220, 220));
